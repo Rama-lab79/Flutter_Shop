@@ -1,18 +1,24 @@
 import 'package:flutter/material.dart';
-import 'screens/product_grid_screen.dart';
+import 'screens/home_screen.dart';
 
 void main() {
-  runApp(MyApp());
+  runApp(const MyShopMiniApp());
 }
 
-class MyApp extends StatelessWidget {
+class MyShopMiniApp extends StatelessWidget {
+  const MyShopMiniApp({Key? key}) : super(key: key);
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Grid Produk',
-      theme: ThemeData(primarySwatch: Colors.blue),
-      home: ProductGridScreen(), // PASTIKAN home didefinisikan
+      title: 'MyShop Mini',
       debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        primarySwatch: Colors.blue,
+        scaffoldBackgroundColor: const Color(0xFFF5F5F5),
+        useMaterial3: true,
+      ),
+      home: const HomeScreen(),
     );
   }
 }
